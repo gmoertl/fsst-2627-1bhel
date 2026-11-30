@@ -6,6 +6,12 @@ pygame.init()
 resolution = (1024, 768)
 pygame.display.set_mode(resolution)
 
+
+#Player 1
+Player1 = pygame.Rect( 20, 20, 100, 100 )
+
+
+
 # 2. Game loop
 while True:
 
