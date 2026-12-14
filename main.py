@@ -4,13 +4,13 @@ pygame.init()
 
 # 1. Fenster
 resolution = (1024, 768)
-pygame.display.set_mode(resolution)
+screen = pygame.display.set_mode(resolution)
 
 
 #Player 1
 Player1 = pygame.Rect( 20, 20, 100, 100 )
 
-
+player = pygame.Rect( 0, 0, 20, 20)
 
 # 2. Game loop
 while True:
@@ -20,3 +20,5 @@ while True:
     for event in events:
         if event.type == 256:
             exit()
+
+    
