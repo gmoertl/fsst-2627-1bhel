@@ -21,4 +21,4 @@ while True:
         if event.type == 256:
             exit()
 
-    
+    # draw the rect
